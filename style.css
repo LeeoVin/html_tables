@@ -1,0 +1,43 @@
+/* General styling for the page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+/* 1. Table Structure */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Merges borders for a clean look */
+  margin-top: 20px;
+}
+
+/* 2. Borders for table, headers, and cells */
+table,
+th,
+td {
+  border: 1px solid #333;
+}
+
+/* Padding for better readability */
+th,
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+/* 3. Header Row Styling */
+th {
+  background-color: #2c3e50; /* Dark Blue/Grey background */
+  color: white; /* White text */
+  font-weight: bold; /* Bold font */
+}
+
+/* 4. Alternating Row Colors (Zebra Striping) */
+tr:nth-child(even) {
+  background-color: #f2f2f2; /* Light grey for even rows */
+}
+
+/* Optional: Hover effect for better interactivity */
+tr:hover {
+  background-color: #ddd;
+}
